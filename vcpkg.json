@@ -1,0 +1,19 @@
+{
+  "name": "ephemera-cpp",
+  "version": "0.1.0",
+  "dependencies": [
+    {
+      "name": "cpr",
+      "features": [
+        "ssl"
+      ]
+    },
+    "glaze",
+    "spdlog",
+    "argparse",
+    "openssl",
+    "gtest",
+    "fmt"
+  ],
+  "builtin-baseline": "5e5d0e1cd7785620868e11a3028d61ee839f3731"
+}
